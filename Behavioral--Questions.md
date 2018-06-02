@@ -4,4 +4,4 @@
 * What is your favorite part of accountancy?
 * What is your favorite part in month end closing?
 * What are the things that you did with external auditors?
-* Do you have any experience working with accounting software?
+* Do you have any experience working with accounting software?:fire:
