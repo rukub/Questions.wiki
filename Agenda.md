@@ -9,3 +9,6 @@
   * SAP
 * **Database knowledge of**
   * SQL
+# sites for applying jobs:
+1. http://www.ogwcpa.com/careers/index.html
+2. http://www.thebeancounter.com/all-posts/passed-the-cpa-exam-resume/
